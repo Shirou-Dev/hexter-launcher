@@ -1,7 +1,7 @@
 {
   "version": "1.0.1",
-  "url": "https://your-domain/HexterLauncher-Setup-1.0.1-win-x64.exe",
-  "sha256": "<SHA256 จาก Get-FileHash ตัวพิมพ์เล็ก/ใหญ่ก็ได้>",
-  "notes": "อัปเดตอะไรบ้าง",
+  "url": "https://github.com/Shirou-Dev/hexter-launcher/releases/download/v1.0.1/HexterLauncher-Setup-1.0.1-win-x64.exe",
+  "sha256": "70968fe1938c637de17c8bed71685b54f4eb91d7eaf9c5b4ada59d04b9164083",
+  "notes": "ปรับปรุงประสิทธิภาพและความเสถียร + Auto Update + System Tray & Settings + ตรวจเวอร์ชัน ArcaneMP",
   "mandatory": false
 }
