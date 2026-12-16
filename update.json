@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "url": "https://your-domain/HexterLauncher-Setup-1.0.1-win-x64.exe",
+  "sha256": "<SHA256 จาก Get-FileHash ตัวพิมพ์เล็ก/ใหญ่ก็ได้>",
+  "notes": "อัปเดตอะไรบ้าง",
+  "mandatory": false
+}
