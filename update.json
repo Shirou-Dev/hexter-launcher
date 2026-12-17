@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/Shirou-Dev/hexter-launcher/releases/download/v1.0.1/HexterLauncher-Setup-1.0.1-win-x64.exe",
-  "sha256": "70968fe1938c637de17c8bed71685b54f4eb91d7eaf9c5b4ada59d04b9164083",
-  "notes": "ปรับปรุงประสิทธิภาพและความเสถียร + Auto Update + System Tray & Settings + ตรวจเวอร์ชัน ArcaneMP",
-  "mandatory": false
+    "version":  "1.0.2",
+    "url":  "https://github.com/Shirou-Dev/hexter-launcher/releases/download/v1.0.2/HexterLauncher-Setup-1.0.2-win-x64.exe",
+    "sha256":  "aec160be659769d0d2e27abdb57f161be0adaef5f0021789a76602bd7e2c9adf",
+    "notes":  "แก้ปัญหา Discord แสดง Discord Username ระหว่างโหลดตัวละคร + รองรับ nxr-discordrpc 0.1.6 (characterLoaded/loading state) + ปรับปรุงความเสถียรของ bridge",
+    "mandatory":  false
 }
